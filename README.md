@@ -83,11 +83,9 @@ I'm a second-year Artificial Intelligence student at **Inha University in Tashke
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
-
-
-
-\</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abduvaliyevabdulaziz/Abduvaliyevabdulaziz/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</div>
 
 ---
 
