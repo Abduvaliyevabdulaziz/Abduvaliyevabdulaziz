@@ -95,7 +95,7 @@ Technologies I am actively studying and applying in coursework and personal proj
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abduvaliyevabdulaziz&theme=ocean_dark" alt="GitHub Contribution Activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abduvaliyevabdulaziz&theme=prussian" alt="GitHub Contribution Activity" />
 </div>
 
 ---
