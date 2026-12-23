@@ -95,7 +95,7 @@ Technologies I am actively studying and applying in coursework and personal proj
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/Abduvaliyevabdulaziz" alt="Abdulaziz Abduvaliyev's GitHub Contribution Chart" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abduvaliyevabdulaziz&theme=tokyonight" alt="GitHub Contribution Activity" />
 </div>
 
 ---
